@@ -60,19 +60,19 @@ function CounterApp() {
       <div className="flex space-x-4">
         <button
           onClick={increment}
-          className="px-6 py-2 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition"
+          className="px-6 py-2 bg-green-500 text-white rounded-lg shadow hover:bg-blue-700 transition"
         >
           +
         </button>
         <button
           onClick={decrement}
-          className="px-6 py-2 bg-yellow-500 text-black rounded-lg shadow hover:bg-yellow-600 transition"
+          className="px-6 py-2 bg-red-500 text-white rounded-lg shadow hover:bg-yellow-600 transition"
         >
           -
         </button>
         <button
           onClick={reset}
-          className="px-6 py-2 bg-gray-700 text-white rounded-lg shadow hover:bg-gray-800 transition"
+          className="px-6 py-2 bg-blue-700 text-white rounded-lg shadow hover:bg-gray-800 transition"
         >
           Reset
         </button>
